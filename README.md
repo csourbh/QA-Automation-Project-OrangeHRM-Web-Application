@@ -68,3 +68,22 @@ The automation ensures:
 
 ## 📂 **Project Structure**
 
+QA_SDET_Portfolio/
+│
+├── src/
+│   ├── main/java/
+│   │   ├── base/              # Base test setup & WebDriver initialization
+│   │   ├── pages/             # Page classes for OrangeHRM modules
+│   │   ├── utils/             # Helper & data utility classes
+│   │   └── config/            # Configurations & property files
+│   │
+│   ├── test/java/
+│   │   └── tests/             # TestNG test cases
+│   │
+│   └── data/                  # Test data (Excel, JSON)
+│
+├── testng.xml                 # Test suite configuration
+├── pom.xml                    # Maven dependencies & plugins
+├── extent-config.xml          # Extent Report configuration
+├── README.md                  # Project documentation
+└── reports/                   # Test execution reports
