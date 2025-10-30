@@ -1,0 +1,6 @@
+QA_SDET_Portfolio/
+├── pom.xml
+├── testng.xml
+├── README.md   ✅
+├── src/
+└── reports/
